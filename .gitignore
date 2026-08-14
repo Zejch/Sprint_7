@@ -1,0 +1,52 @@
+### Allure temp ###
+.allure/
+
+### Maven ###
+target/
+.mvn/
+
+### IntelliJ IDEA ###
+.idea/
+*.iml
+*.ipr
+*.iws
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+build/
+
+### VS Code ###
+.vscode/
+
+### OS ###
+.DS_Store
+Thumbs.db
+desktop.ini
+
+### Logs ###
+*.log
+
+### Test reports ###
+/test-output/
+/surefire-reports/
+
+### Other ###
+*.bak
+*.tmp
+*.swp
+*~
+~*
